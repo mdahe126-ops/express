@@ -1,0 +1,116 @@
+{
+  "info": {
+    "_postman_id": "7f786c51-e312-4b60-af9a-679f88edb143",
+    "name": "first_http_project",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60341202",
+    "_collection_link": "https://go.postman.co/collection/60341202-7f786c51-e312-4b60-af9a-679f88edb143?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Sign_up_practise",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Mohamed Dahe\",\r\n  \"email\": \"dahy@example.com\",\r\n  \"password\": \"123456\"\r\n}\r\n \r\n\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4000/signu",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "signu"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Sign_up_express",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n      \"id\": 23,\r\n      \"name\": \"dahe\",\r\n      \"email\": \"dahe@gmail.com\",\r\n      \"age\": 21\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/signUP",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "signUP"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Sign_up_express Copy",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n      \"id\": 23,\r\n      \"name\": \"ghada2\",\r\n      \"email\": \"ghada2@gmail.com\",\r\n      \"age\": 21\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/signUP",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "signUP"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SignUp_Patch_express Copy 2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/user/83",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "user",
+            "83"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
